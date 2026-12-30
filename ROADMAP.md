@@ -4,7 +4,8 @@
 - [x] Validate public catalog metadata in CI and schedule remote entry-file verification.
 - [x] Establish versioned topic, claim, citation and simulation metadata; validate three real draft pilot records in CI.
 - [ ] Expand metadata manifests across domains and independently review claims.
-- [ ] Verify topic-level cross-domain links and source freshness in CI
+- [x] Add offline citation freshness reporting and scheduled allowlisted reachability checks for three pilot sources.
+- [ ] Expand topic-level cross-domain and citation freshness validation beyond pilot coverage
 - [x] Add development and diagnostic query corpora with cross-domain and out-of-scope cases; improve phrase-aware lexical routing.
 - [x] Add pinned public topic-index snapshots and lexical topic-enhanced diagnostic routing (1161 topics across ten repositories).
 - [x] Schedule deterministic snapshot refresh and validate generated artifacts before publication.

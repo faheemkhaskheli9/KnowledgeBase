@@ -37,3 +37,7 @@ No opposing structured assertions or recorded-review disagreements were found **
 Use the [metadata standard](../standards.md) and validate new claim manifests before assigning curated proposition keys. Pass `--metadata` and `--assertions` together for alternative inputs. Obtain actual source text and expert review before recording support, contradiction or an evidence decision. Preserve source revision, scope, units, validity dates and uncertainty; future numeric/fuzzy conflict detection requires additional structured context and evaluation.
 
 The tool does not fetch links, execute simulations, use an LLM or require a paid service.
+
+## Citation freshness monitoring
+
+Run `python check_sources.py` for the recorded date/expiry report. The optional `--remote` mode checks link reachability using an HTTPS host allowlist ([policy](../metadata/citation-hosts.json)), bounded redirects and request timeouts. It checks HEAD first, falling back to a range GET only when HEAD is unsupported; it never reads response bodies. The weekly read-only workflow reports missing, blocked, unavailable and reachable links without editing metadata or promoting claims. A successful probe establishes neither a source's scientific currency nor claim support. The initial coverage is only three cited pilot sources; expanded manifests and explicit review remain required.

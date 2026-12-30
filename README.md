@@ -34,4 +34,4 @@ AI assistants can also use the [knowledge base routing guide](https://github.com
 - [Cross-domain routes](cross-domain.md)
 - [Machine-readable catalog](catalog.json)
 
-Run tests: `python -m unittest -v`. This is lexical routing, not semantic retrieval, not an MCP server, and not automatic synchronization.
+Run tests: `python -m unittest -v`. Validate catalog entries locally with `python check_catalog.py`, or check public GitHub entry paths with `python check_catalog.py --remote` (network required; unverified requests are reported separately from missing entries). This is lexical routing, not semantic retrieval, not an MCP server, and not automatic synchronization.

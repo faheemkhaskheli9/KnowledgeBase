@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "assertions": [
+    {
+      "repository": "Physical-Sciences-Knowledge-Base",
+      "revision": "7277abdec2ca8f17bb4a4b0b8f80633ff0b73998",
+      "path": "physics/topics/harmonic-oscillator.md",
+      "claim_id": "concept",
+      "proposition": "angular-frequency-square-root-stiffness-over-mass",
+      "scope": {
+        "motion": "ideal undamped linear spring",
+        "frame": "inertial"
+      },
+      "polarity": "affirm"
+    },
+    {
+      "repository": "Engineering-Knowledge-Base",
+      "revision": "fc6810657b15ffa9bf297cd7ef40d94b612f8486",
+      "path": "robotics/topics/planar-arm-kinematics.md",
+      "claim_id": "concept",
+      "proposition": "endpoint-is-vector-sum-of-link-displacements",
+      "scope": {
+        "geometry": "planar two revolute joint arm",
+        "model": "kinematic"
+      },
+      "polarity": "affirm"
+    },
+    {
+      "repository": "Life-Sciences-Knowledge-Base",
+      "revision": "a8b35abcbc1248642428e81d8b0419cfe471872f",
+      "path": "genetics/topics/genetic-drift.md",
+      "claim_id": "concept",
+      "proposition": "allele-frequency-fluctuates-through-random-sampling",
+      "scope": {
+        "population": "fixed diploid population",
+        "selection": "neutral",
+        "model": "wright-fisher"
+      },
+      "polarity": "affirm"
+    }
+  ]
+}

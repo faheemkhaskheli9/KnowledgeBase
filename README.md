@@ -34,6 +34,7 @@ AI assistants can also use the [knowledge base routing guide](https://github.com
 - [Knowledge metadata schema](schemas/knowledge-metadata.schema.json) and [three-model pilot](metadata/pilot.json)
 - [Cross-domain routes](cross-domain.md)
 - [Machine-readable catalog](catalog.json)
+- [Provenance graph and review audit](docs/provenance.md) — trace claims, citations and simulations; identify cross-repository overlap candidates.
 - [Federated topic index and search](federated/README.md) — 1,161 pinned topic records across the ten public knowledge repositories.
 
 Run `python federated_search.py search 'cache eviction'` for topic paths, or `python federated_search.py route 'membrane permeability'` to supplement catalog routing. Run tests: `python -m unittest -v`. Run `python knowledge_metadata.py` for the pilot evidence-metadata assessment. Validate catalog entries locally with `python check_catalog.py`, or check public GitHub entry paths with `python check_catalog.py --remote` (network required; unverified requests are reported separately from missing entries). Run `python evaluate_router.py --summary` for development routing metrics and `python evaluate_router.py --challenge` for diagnostic misses. See [routing evaluation](evals/README.md). This is lexical routing, not semantic retrieval, not an MCP server, and not automatic synchronization.

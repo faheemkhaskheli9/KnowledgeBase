@@ -9,7 +9,8 @@
 - [x] Add pinned public topic-index snapshots and lexical topic-enhanced diagnostic routing (1161 topics across ten repositories).
 - [ ] Improve retrieval with independently sampled queries, semantic matching, and automatic snapshot refresh
 - [x] Build offline topic-level federated discovery with commit/index provenance.
-- [ ] Build claim-level provenance graph and duplicate/contradiction candidate detection
+- [x] Build pinned topic/claim provenance graph, cross-repository overlap detection and structured assertion conflict pilot.
+- [ ] Expand claim and assertion coverage, independently review overlap findings, and evaluate numerical/semantic contradiction detection
 - [ ] Add read-only MCP service with explicit tool permissions and private-data exclusion
 - [ ] Integrate external simulation metadata and reproducibility checks
 

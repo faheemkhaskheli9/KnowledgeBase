@@ -17,3 +17,4 @@ jobs:
       - run: python evaluate_router.py --challenge --summary
       - run: python evaluate_router.py --federated --summary
       - run: python evaluate_router.py --federated --challenge --summary
+      - run: python provenance.py summary

@@ -43,11 +43,16 @@ def evaluate(cases, router=route):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--summary", action="store_true")
+    parser.add_argument("--federated", action="store_true", help="evaluate combined catalog and topic discovery")
     parser.add_argument("--challenge", action="store_true", help="report untuned diagnostic corpus")
     args = parser.parse_args()
     path = "evals/router-challenge.json" if args.challenge else "evals/router-cases.json"
     data = json.loads((ROOT / path).read_text(encoding="utf-8"))
-    result = evaluate(data["cases"])
+    if args.federated:
+        from federated_search import federated_route
+        result = evaluate(data["cases"], federated_route)
+    else:
+        result = evaluate(data["cases"])
     if args.summary:
         result.pop("misses")
     print(json.dumps(result, indent=2))

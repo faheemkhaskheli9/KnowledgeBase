@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "shards": {
+    "AI-Knowledge-Base": {
+      "count": 461,
+      "sha256": "3efa88f6486a0eb6a6ea9c91de0e825d672871da61d93a5f8bbddde2d3ca26d5"
+    },
+    "Computer-Science-Knowledge-Base": {
+      "count": 300,
+      "sha256": "f17a8e02c1ca20f361848c928992de1856acba1d309e87d3db7c30e5be5f1c0e"
+    },
+    "Engineering-Knowledge-Base": {
+      "count": 9,
+      "sha256": "ac0cd83dc4dda425ca6153005ee7e334646b1b071575e8fe0d74b22238f25db4"
+    },
+    "Game-Design-KnowledgeBase": {
+      "count": 97,
+      "sha256": "6c47f19e36f1f807468aa9a31bef2aa7e83ca6f8630e593b1c45277b434745df"
+    },
+    "Life-Sciences-Knowledge-Base": {
+      "count": 7,
+      "sha256": "6007c842425371283b5c7ee92ad051eb29747129ed21190670cd7596773eaec4"
+    },
+    "Mathematics-Knowledge-Base": {
+      "count": 9,
+      "sha256": "341300ea5984e8aaff0c153204b1ea04d49d9ca6b451f63a7fc4b4c29b28dd27"
+    },
+    "Medical-Knowledge-Base": {
+      "count": 224,
+      "sha256": "a4cb5f0c803cedd5d0a7580c178358cdc9af631c81823a3fe7b12dd735dbcfce"
+    },
+    "Physical-Sciences-Knowledge-Base": {
+      "count": 37,
+      "sha256": "db4a2f80b68af63b7c5583cec035b341d916169e1d890d2d158b87f1882cd3c1"
+    },
+    "Scientific-Research-Knowledge-Base": {
+      "count": 8,
+      "sha256": "04b67d99daa52c3904b1ce6524b5309f4a40106ca97fdbe358a17c3b77807c78"
+    },
+    "Social-Sciences-Knowledge-Base": {
+      "count": 9,
+      "sha256": "e7a36c3c1ed1236ca0f4290b9432fde24ca0d7f18863f46f2c29590ab2950836"
+    }
+  },
+  "source_manifest_sha256": "c69ee509561e8879c0c9af6504bbc279e86372a49149b75c820246f06d2cd017"
+}

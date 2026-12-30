@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "repositories": [
+    {
+      "repository": "AI-Knowledge-Base",
+      "revision": "52f2da219e21c6e41ba9d0a1f05c2193c57489b1",
+      "indexes": [
+        {
+          "path": "INDEX.md",
+          "blob_sha": "32923aa4a4a1c5b3aecd9f020d495409faab1e16"
+        }
+      ]
+    },
+    {
+      "repository": "Computer-Science-Knowledge-Base",
+      "revision": "e55a939f3de34e69db804e71408a718b684e9f98",
+      "indexes": [
+        {
+          "path": "cybersecurity/index.json",
+          "blob_sha": "5816fd5e893ca056d4d5006c829ecf8f4b27a925"
+        },
+        {
+          "path": "software-engineering/INDEX.md",
+          "blob_sha": "82cdaecee0baf5b6baab17c1091e0945db29a131"
+        }
+      ]
+    },
+    {
+      "repository": "Medical-Knowledge-Base",
+      "revision": "4285d29510e9c7c53300a96658194a4f8d364bc9",
+      "indexes": [
+        {
+          "path": "docs/kb-index.json",
+          "blob_sha": "3bad2541faeb1cb8eef509c52f6683c84a633636"
+        }
+      ]
+    },
+    {
+      "repository": "Physical-Sciences-Knowledge-Base",
+      "revision": "7277abdec2ca8f17bb4a4b0b8f80633ff0b73998",
+      "indexes": [
+        {
+          "path": "astronomy/INDEX.md",
+          "blob_sha": "498020b13643f7806acbdc07a1d5d6136e74009b"
+        },
+        {
+          "path": "chemistry/INDEX.md",
+          "blob_sha": "d7ef720c0370a0cd8825053fce05bd29138b9a2d"
+        },
+        {
+          "path": "earth-science/INDEX.md",
+          "blob_sha": "aea8eeb3b2eb66e20d4ed035c3d747e9a1c3a01b"
+        },
+        {
+          "path": "materials-science/INDEX.md",
+          "blob_sha": "a8e998d2862e4675db62843aa9e710b19f587f71"
+        },
+        {
+          "path": "physics/INDEX.md",
+          "blob_sha": "c46a4a64f50d4ab9471cfcdb19589db7ee7240ff"
+        }
+      ]
+    },
+    {
+      "repository": "Life-Sciences-Knowledge-Base",
+      "revision": "a8b35abcbc1248642428e81d8b0419cfe471872f",
+      "indexes": [
+        {
+          "path": "cell-biology/INDEX.md",
+          "blob_sha": "eafc69cc82b382cbd8027ede3145f2bcf6f5dfe9"
+        },
+        {
+          "path": "ecology/INDEX.md",
+          "blob_sha": "2a1588194c9cf8ad8dd1f80a4fe7df43ce77602e"
+        },
+        {
+          "path": "genetics/INDEX.md",
+          "blob_sha": "ec0ce5e8d9aaa0b77d486e69ba568c57862a48bd"
+        },
+        {
+          "path": "molecular-biology/INDEX.md",
+          "blob_sha": "8f248e54ac4cb5180f3e88699e28f5e4352c8245"
+        }
+      ]
+    },
+    {
+      "repository": "Engineering-Knowledge-Base",
+      "revision": "fc6810657b15ffa9bf297cd7ef40d94b612f8486",
+      "indexes": [
+        {
+          "path": "chemical-engineering/INDEX.md",
+          "blob_sha": "715adb0067e82f952111eaecf1ef77f8dbd504a7"
+        },
+        {
+          "path": "civil-engineering/INDEX.md",
+          "blob_sha": "e25ddb417a00e5af55591ff45825353f14792da9"
+        },
+        {
+          "path": "electrical-engineering/INDEX.md",
+          "blob_sha": "f22a5fe94a4843992b628228eb72aee85a29290d"
+        },
+        {
+          "path": "energy-systems/INDEX.md",
+          "blob_sha": "a7e2b769fd2d80b0208d76b6b4096c6ac3b58377"
+        },
+        {
+          "path": "mechanical-engineering/INDEX.md",
+          "blob_sha": "a316c56bd47717a2aea9375e842854f1d930e049"
+        },
+        {
+          "path": "robotics/INDEX.md",
+          "blob_sha": "82ea8fa518d9966bd399db47ef13fd352e41eed3"
+        }
+      ]
+    },
+    {
+      "repository": "Mathematics-Knowledge-Base",
+      "revision": "3996308b7a1f97bc0a88387b2301543e79ff57d4",
+      "indexes": [
+        {
+          "path": "index.json",
+          "blob_sha": "912b50e8647f666d5087bad5061f57eebba822a4"
+        }
+      ]
+    },
+    {
+      "repository": "Scientific-Research-Knowledge-Base",
+      "revision": "0fbe15916ea697240bc290ed030299d9a84a09dd",
+      "indexes": [
+        {
+          "path": "index.json",
+          "blob_sha": "2fd28670a7c07381a1f69852a28e6915c6f0e00e"
+        }
+      ]
+    },
+    {
+      "repository": "Social-Sciences-Knowledge-Base",
+      "revision": "a7f906e756a825fa7ec4ac1018e108aca2a7a2d4",
+      "indexes": [
+        {
+          "path": "index.json",
+          "blob_sha": "a0713d8d26d17a12e4042f27109124275bb8521d"
+        }
+      ]
+    },
+    {
+      "repository": "Game-Design-KnowledgeBase",
+      "revision": "3396b85d78fb6a0fe6c078881eae1bb966c175bd",
+      "indexes": [
+        {
+          "path": "index.json",
+          "blob_sha": "92be4fa2db1970c746ccccf1a09a1c3621935522"
+        }
+      ]
+    }
+  ]
+}

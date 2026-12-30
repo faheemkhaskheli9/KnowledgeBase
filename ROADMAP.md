@@ -6,10 +6,12 @@
 - [ ] Expand metadata manifests across domains and independently review claims.
 - [ ] Verify topic-level cross-domain links and source freshness in CI
 - [x] Add development and diagnostic query corpora with cross-domain and out-of-scope cases; improve phrase-aware lexical routing.
-- [ ] Improve diagnostic routing via current topic indexes, independently sampled queries, and semantic retrieval
-- [ ] Build topic-level federated retrieval and provenance graph
+- [x] Add pinned public topic-index snapshots and lexical topic-enhanced diagnostic routing (1161 topics across ten repositories).
+- [ ] Improve retrieval with independently sampled queries, semantic matching, and automatic snapshot refresh
+- [x] Build offline topic-level federated discovery with commit/index provenance.
+- [ ] Build claim-level provenance graph and duplicate/contradiction candidate detection
 - [ ] Add read-only MCP service with explicit tool permissions and private-data exclusion
 - [ ] Integrate external simulation metadata and reproducibility checks
 
-- [x] Implement offline topic-level federation pilot for three compatible indexed repositories, including pinned links and validation.
-- [ ] Extend federation adapters to remaining heterogeneous index formats and add independent query evaluation.
+- [x] Preserve the three-repository local checkout retrieval pilot and extend full index-format coverage through the federated snapshot.
+- [ ] Consolidate the local checkout and snapshot interfaces without losing pilot compatibility.

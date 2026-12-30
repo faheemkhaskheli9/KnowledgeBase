@@ -26,12 +26,12 @@ class Topic:
     terms: frozenset
 
 
-def load_topics(output=OUT):
+def load_topics(output=OUT, manifest_path=MANIFEST):
     entries = []
     seen = set()
-    sources = checked_manifest()
+    sources = checked_manifest(manifest_path)
     snapshot = json.loads((output / "snapshot.json").read_text(encoding="utf-8"))
-    if snapshot.get("schema_version") != 1 or snapshot.get("source_manifest_sha256") != hashlib.sha256(MANIFEST.read_bytes()).hexdigest():
+    if snapshot.get("schema_version") != 1 or snapshot.get("source_manifest_sha256") != hashlib.sha256(manifest_path.read_bytes()).hexdigest():
         raise ValueError("snapshot provenance mismatch; rebuild required")
     if set(snapshot["shards"]) != {s["repository"] for s in sources}:
         raise ValueError("snapshot shard coverage mismatch")

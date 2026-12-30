@@ -184,14 +184,16 @@ def read_inputs(repo, workspace, export):
     return paths, read
 
 
-def build(workspace, output=OUT, export=False):
+def build(workspace, output=OUT, export=False, manifest_path=MANIFEST):
     output.mkdir(parents=True, exist_ok=True)
     counts = {}
     shards = {}
-    for r in checked_manifest():
+    for r in checked_manifest(manifest_path):
         paths, read = read_inputs(r, workspace, export)
         topics = {}
         for idx in r["indexes"]:
+            if idx["path"] not in paths:
+                raise ValueError(f"index not a regular file in pinned tree: {idx['path']}")
             raw = read(idx["path"])
             if git_blob_sha(raw) != idx["blob_sha"]:
                 raise ValueError(f"index blob mismatch: {r['repository']}/{idx['path']}")
@@ -210,7 +212,7 @@ def build(workspace, output=OUT, export=False):
         target.write_text("".join(json.dumps(topics[p], ensure_ascii=False, sort_keys=True, separators=(",", ":"))+"\n" for p in sorted(topics)), encoding="utf-8")
         counts[r["repository"]] = len(topics)
         shards[r["repository"]] = {"count": len(topics), "sha256": hashlib.sha256(target.read_bytes()).hexdigest()}
-    snapshot = {"schema_version": 1, "source_manifest_sha256": hashlib.sha256(MANIFEST.read_bytes()).hexdigest(), "shards": shards}
+    snapshot = {"schema_version": 1, "source_manifest_sha256": hashlib.sha256(manifest_path.read_bytes()).hexdigest(), "shards": shards}
     (output / "snapshot.json").write_text(json.dumps(snapshot, indent=2, sort_keys=True)+"\n", encoding="utf-8")
     return counts
 

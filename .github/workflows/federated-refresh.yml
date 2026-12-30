@@ -1,0 +1,43 @@
+name: Refresh public topic snapshot
+on:
+  schedule:
+    - cron: "45 5 * * 1,4"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: federated-refresh-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Rebuild pinned public discovery snapshot
+        run: python refresh_federation.py --fetch --apply
+      - name: Validate before publication
+        run: |
+          python -m unittest -v
+          python provenance.py summary
+          python evaluate_router.py --federated --challenge --summary
+      - name: Commit validated generated files only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- federated/source-manifest.json federated/topics/
+          if git diff --cached --quiet; then
+            echo "No snapshot changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh public topic snapshot"
+          gh auth setup-git
+          git push origin HEAD:main

@@ -7,7 +7,8 @@
 - [ ] Verify topic-level cross-domain links and source freshness in CI
 - [x] Add development and diagnostic query corpora with cross-domain and out-of-scope cases; improve phrase-aware lexical routing.
 - [x] Add pinned public topic-index snapshots and lexical topic-enhanced diagnostic routing (1161 topics across ten repositories).
-- [ ] Improve retrieval with independently sampled queries, semantic matching, and automatic snapshot refresh
+- [x] Schedule deterministic snapshot refresh and validate generated artifacts before publication.
+- [ ] Improve retrieval with independently sampled queries and semantic matching
 - [x] Build offline topic-level federated discovery with commit/index provenance.
 - [x] Build pinned topic/claim provenance graph, cross-repository overlap detection and structured assertion conflict pilot.
 - [ ] Expand claim and assertion coverage, independently review overlap findings, and evaluate numerical/semantic contradiction detection

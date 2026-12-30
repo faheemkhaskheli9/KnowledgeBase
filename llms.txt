@@ -1,0 +1,17 @@
+# KnowledgeBase
+
+> Public discovery catalog. Read full relevant sources before relying on claims.
+
+- [AI and machine learning](https://github.com/faheemkhaskheli9/AI-Knowledge-Base/blob/HEAD/INDEX.md)
+- [Computing](https://github.com/faheemkhaskheli9/Computer-Science-Knowledge-Base/blob/HEAD/README.md)
+- [Medical sciences](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base/blob/HEAD/KB-INDEX.md)
+- [Physical sciences](https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base/blob/HEAD/README.md)
+- [Life sciences](https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base/blob/HEAD/README.md)
+- [Engineering](https://github.com/faheemkhaskheli9/Engineering-Knowledge-Base/blob/HEAD/README.md)
+- [Mathematics](https://github.com/faheemkhaskheli9/Mathematics-Knowledge-Base/blob/HEAD/INDEX.md)
+- [Scientific research](https://github.com/faheemkhaskheli9/Scientific-Research-Knowledge-Base/blob/HEAD/INDEX.md)
+- [Social sciences](https://github.com/faheemkhaskheli9/Social-Sciences-Knowledge-Base/blob/HEAD/INDEX.md)
+- [Game design](https://github.com/faheemkhaskheli9/Game-Design-KnowledgeBase/blob/HEAD/INDEX.md)
+- [Scientific simulations](https://github.com/faheemkhaskheli9/Simulations/blob/HEAD/README.md)
+- [Evolution simulation](https://github.com/faheemkhaskheli9/Evolutions/blob/HEAD/README.md)
+- [Brain research](https://github.com/faheemkhaskheli9/Brain/blob/HEAD/README.md)

@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "repositories": [
+    {
+      "id": "AI-Knowledge-Base",
+      "title": "AI and machine learning",
+      "url": "https://github.com/faheemkhaskheli9/AI-Knowledge-Base",
+      "entry": "INDEX.md",
+      "keywords": [
+        "ai",
+        "artificial",
+        "intelligence",
+        "machine",
+        "learning",
+        "deep",
+        "learning",
+        "llm",
+        "rag",
+        "agents",
+        "agi",
+        "vision",
+        "speech"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Computer-Science-Knowledge-Base",
+      "title": "Computing",
+      "url": "https://github.com/faheemkhaskheli9/Computer-Science-Knowledge-Base",
+      "entry": "README.md",
+      "keywords": [
+        "computer",
+        "science",
+        "algorithms",
+        "programming",
+        "software",
+        "engineering",
+        "system",
+        "design",
+        "cybersecurity",
+        "security",
+        "networks",
+        "databases",
+        "operating",
+        "systems"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Medical-Knowledge-Base",
+      "title": "Medical sciences",
+      "url": "https://github.com/faheemkhaskheli9/Medical-Knowledge-Base",
+      "entry": "KB-INDEX.md",
+      "keywords": [
+        "medicine",
+        "medical",
+        "healthcare",
+        "clinical",
+        "pharmacology",
+        "diagnosis",
+        "diseases",
+        "treatment"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Physical-Sciences-Knowledge-Base",
+      "title": "Physical sciences",
+      "url": "https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base",
+      "entry": "README.md",
+      "keywords": [
+        "physics",
+        "chemistry",
+        "astronomy",
+        "earth",
+        "science",
+        "materials",
+        "thermodynamics",
+        "quantum",
+        "mechanics"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Life-Sciences-Knowledge-Base",
+      "title": "Life sciences",
+      "url": "https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base",
+      "entry": "README.md",
+      "keywords": [
+        "biology",
+        "genetics",
+        "ecology",
+        "neuroscience",
+        "cell",
+        "biology",
+        "evolution",
+        "molecular",
+        "biology"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Engineering-Knowledge-Base",
+      "title": "Engineering",
+      "url": "https://github.com/faheemkhaskheli9/Engineering-Knowledge-Base",
+      "entry": "README.md",
+      "keywords": [
+        "engineering",
+        "robotics",
+        "electrical",
+        "mechanical",
+        "aerospace",
+        "civil",
+        "chemical",
+        "energy",
+        "control",
+        "systems"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Mathematics-Knowledge-Base",
+      "title": "Mathematics",
+      "url": "https://github.com/faheemkhaskheli9/Mathematics-Knowledge-Base",
+      "entry": "INDEX.md",
+      "keywords": [
+        "mathematics",
+        "algebra",
+        "calculus",
+        "probability",
+        "statistics",
+        "optimization",
+        "logic",
+        "graphs",
+        "numerical"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Scientific-Research-Knowledge-Base",
+      "title": "Scientific research",
+      "url": "https://github.com/faheemkhaskheli9/Scientific-Research-Knowledge-Base",
+      "entry": "INDEX.md",
+      "keywords": [
+        "research",
+        "experiments",
+        "experimental",
+        "design",
+        "evidence",
+        "methodology",
+        "literature",
+        "reproducibility",
+        "data",
+        "provenance"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Social-Sciences-Knowledge-Base",
+      "title": "Social sciences",
+      "url": "https://github.com/faheemkhaskheli9/Social-Sciences-Knowledge-Base",
+      "entry": "INDEX.md",
+      "keywords": [
+        "economics",
+        "governance",
+        "psychology",
+        "sociology",
+        "business",
+        "development",
+        "social",
+        "science",
+        "policy",
+        "inequality"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Game-Design-KnowledgeBase",
+      "title": "Game design",
+      "url": "https://github.com/faheemkhaskheli9/Game-Design-KnowledgeBase",
+      "entry": "INDEX.md",
+      "keywords": [
+        "game",
+        "design",
+        "gameplay",
+        "mechanics",
+        "progression",
+        "balance",
+        "storytelling",
+        "game",
+        "development"
+      ],
+      "visibility": "public",
+      "kind": "knowledge"
+    },
+    {
+      "id": "Simulations",
+      "title": "Scientific simulations",
+      "url": "https://github.com/faheemkhaskheli9/Simulations",
+      "entry": "README.md",
+      "keywords": [
+        "simulation",
+        "physics",
+        "dynamics",
+        "weather",
+        "astronomy"
+      ],
+      "visibility": "public",
+      "kind": "implementation"
+    },
+    {
+      "id": "Evolutions",
+      "title": "Evolution simulation",
+      "url": "https://github.com/faheemkhaskheli9/Evolutions",
+      "entry": "README.md",
+      "keywords": [
+        "evolution",
+        "genetics",
+        "simulation",
+        "biology"
+      ],
+      "visibility": "public",
+      "kind": "implementation"
+    },
+    {
+      "id": "Brain",
+      "title": "Brain research",
+      "url": "https://github.com/faheemkhaskheli9/Brain",
+      "entry": "README.md",
+      "keywords": [
+        "brain",
+        "cognition",
+        "agi",
+        "research",
+        "architecture"
+      ],
+      "visibility": "public",
+      "kind": "implementation"
+    }
+  ]
+}

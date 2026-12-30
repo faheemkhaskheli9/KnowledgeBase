@@ -10,3 +10,6 @@
 - [ ] Build topic-level federated retrieval and provenance graph
 - [ ] Add read-only MCP service with explicit tool permissions and private-data exclusion
 - [ ] Integrate external simulation metadata and reproducibility checks
+
+- [x] Implement offline topic-level federation pilot for three compatible indexed repositories, including pinned links and validation.
+- [ ] Extend federation adapters to remaining heterogeneous index formats and add independent query evaluation.

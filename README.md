@@ -36,3 +36,7 @@ AI assistants can also use the [knowledge base routing guide](https://github.com
 - [Machine-readable catalog](catalog.json)
 
 Run tests: `python -m unittest -v`. Run `python knowledge_metadata.py` for the pilot evidence-metadata assessment. Validate catalog entries locally with `python check_catalog.py`, or check public GitHub entry paths with `python check_catalog.py --remote` (network required; unverified requests are reported separately from missing entries). Run `python evaluate_router.py --summary` for development routing metrics and `python evaluate_router.py --challenge` for diagnostic misses. See [routing evaluation](evals/README.md). This is lexical routing, not semantic retrieval, not an MCP server, and not automatic synchronization.
+
+## Topic-level retrieval pilot
+
+Clone the Mathematics, Scientific Research and Social Sciences repositories as sibling directories; then run `python topics.py build /path/to/checkouts --snapshot topic-snapshot.json` and `python topics.py search "statistical power" --snapshot topic-snapshot.json`. The pilot requires HEAD to match cached origin/main and the catalog URL; run git fetch explicitly to refresh. It does not prove the cached revision is current or reachable remotely. The pilot uses committed indexes only and returns revision-pinned Markdown URLs, draft status, source URLs and matched terms. Missing or invalid checkouts are reported; a partial snapshot is not complete ecosystem coverage. No source files are executed. Scores are lexical, not evidence confidence.

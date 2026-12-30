@@ -31,7 +31,8 @@ AI assistants can also use the [knowledge base routing guide](https://github.com
 
 - [Agent instructions](AGENTS.md)
 - [Metadata and trust standards](standards.md)
+- [Knowledge metadata schema](schemas/knowledge-metadata.schema.json) and [three-model pilot](metadata/pilot.json)
 - [Cross-domain routes](cross-domain.md)
 - [Machine-readable catalog](catalog.json)
 
-Run tests: `python -m unittest -v`. Validate catalog entries locally with `python check_catalog.py`, or check public GitHub entry paths with `python check_catalog.py --remote` (network required; unverified requests are reported separately from missing entries). This is lexical routing, not semantic retrieval, not an MCP server, and not automatic synchronization.
+Run tests: `python -m unittest -v`. Run `python knowledge_metadata.py` for the pilot evidence-metadata assessment. Validate catalog entries locally with `python check_catalog.py`, or check public GitHub entry paths with `python check_catalog.py --remote` (network required; unverified requests are reported separately from missing entries). This is lexical routing, not semantic retrieval, not an MCP server, and not automatic synchronization.

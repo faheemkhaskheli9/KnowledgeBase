@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "repository": "Physical-Sciences-Knowledge-Base",
+      "id": "harmonic-oscillator",
+      "path": "physics/topics/harmonic-oscillator.md",
+      "revision": "7277abdec2ca8f17bb4a4b0b8f80633ff0b73998",
+      "title": "Simple harmonic motion",
+      "domain": "physics",
+      "tags": [
+        "harmonic oscillator",
+        "numerical model",
+        "simulation"
+      ],
+      "status": "draft",
+      "sources": [
+        {
+          "id": "reference",
+          "title": "OpenStax University Physics: Simple Harmonic Motion",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+          "link_checked_on": null,
+          "link_valid_until": null
+        }
+      ],
+      "claims": [
+        {
+          "id": "concept",
+          "text": "For an ideal undamped linear spring, the angular frequency is the square root of stiffness divided by mass.",
+          "locator": "Concepts",
+          "source_ids": [
+            "reference"
+          ],
+          "review": null
+        }
+      ],
+      "simulations": [
+        {
+          "id": "harmonic-oscillator",
+          "script": "physics/simulations/harmonic-oscillator/simulation.py",
+          "test": "physics/simulations/harmonic-oscillator/test_simulation.py",
+          "runtime": "Python 3.10+",
+          "dependencies": [],
+          "randomness": "deterministic",
+          "seed": null,
+          "output": "csv",
+          "assumptions": "Linear undamped spring; inertial frame; SI units."
+        }
+      ]
+    },
+    {
+      "repository": "Engineering-Knowledge-Base",
+      "id": "planar-arm-kinematics",
+      "path": "robotics/topics/planar-arm-kinematics.md",
+      "revision": "fc6810657b15ffa9bf297cd7ef40d94b612f8486",
+      "title": "Planar two-link robot kinematics",
+      "domain": "robotics",
+      "tags": [
+        "forward kinematics",
+        "inverse kinematics",
+        "workspace"
+      ],
+      "status": "draft",
+      "sources": [
+        {
+          "id": "reference",
+          "title": "University of Illinois ECE 470, lecture 11",
+          "url": "https://publish.illinois.edu/ece470-intro-robotics/files/2024/02/ECE470Lec11-2.pdf#page=4",
+          "link_checked_on": null,
+          "link_valid_until": null
+        }
+      ],
+      "claims": [
+        {
+          "id": "concept",
+          "text": "The end position of a planar two-revolute-joint arm is the vector sum of the two link displacements.",
+          "locator": "Concepts",
+          "source_ids": [
+            "reference"
+          ],
+          "review": null
+        }
+      ],
+      "simulations": [
+        {
+          "id": "planar-arm-kinematics",
+          "script": "robotics/simulations/planar-arm-kinematics/simulation.py",
+          "test": "robotics/simulations/planar-arm-kinematics/test_simulation.py",
+          "runtime": "Python 3.10+",
+          "dependencies": [],
+          "randomness": "deterministic",
+          "seed": null,
+          "output": "csv",
+          "assumptions": "Pure 2D geometry; ignores collisions, limits, dynamics and uncertainty."
+        }
+      ]
+    },
+    {
+      "repository": "Life-Sciences-Knowledge-Base",
+      "id": "genetic-drift",
+      "path": "genetics/topics/genetic-drift.md",
+      "revision": "a8b35abcbc1248642428e81d8b0419cfe471872f",
+      "title": "Genetic drift in finite populations",
+      "domain": "genetics",
+      "tags": [
+        "genetic drift",
+        "population genetics",
+        "simulation"
+      ],
+      "status": "draft",
+      "sources": [
+        {
+          "id": "reference",
+          "title": "OpenStax Biology 2e: Population Genetics",
+          "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics",
+          "link_checked_on": null,
+          "link_valid_until": null
+        }
+      ],
+      "claims": [
+        {
+          "id": "concept",
+          "text": "In the neutral Wright–Fisher model with a fixed diploid population, allele frequencies fluctuate through random sampling.",
+          "locator": "Concepts",
+          "source_ids": [
+            "reference"
+          ],
+          "review": null
+        }
+      ],
+      "simulations": [
+        {
+          "id": "genetic-drift",
+          "script": "genetics/simulations/genetic-drift/simulation.py",
+          "test": "genetics/simulations/genetic-drift/test_simulation.py",
+          "runtime": "Python 3.10+",
+          "dependencies": [],
+          "randomness": "seeded",
+          "seed": 42,
+          "output": "csv",
+          "assumptions": "Neutral alleles; fixed diploid population; no migration or mutation; synthetic results."
+        }
+      ]
+    }
+  ]
+}

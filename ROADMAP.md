@@ -12,7 +12,8 @@
 - [x] Build offline topic-level federated discovery with commit/index provenance.
 - [x] Build pinned topic/claim provenance graph, cross-repository overlap detection and structured assertion conflict pilot.
 - [ ] Expand claim and assertion coverage, independently review overlap findings, and evaluate numerical/semantic contradiction detection
-- [ ] Add read-only MCP service with explicit tool permissions and private-data exclusion
+- [x] Add local read-only MCP service with bounded tools, public-only access and opt-in pinned Git topic reads.
+- [ ] Evaluate compatibility with additional MCP clients and deployments; no public unauthenticated endpoint
 - [ ] Integrate external simulation metadata and reproducibility checks
 
 - [x] Preserve the three-repository local checkout retrieval pilot and extend full index-format coverage through the federated snapshot.

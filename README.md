@@ -34,6 +34,7 @@ AI assistants can also use the [knowledge base routing guide](https://github.com
 - [Knowledge metadata schema](schemas/knowledge-metadata.schema.json) and [three-model pilot](metadata/pilot.json)
 - [Cross-domain routes](cross-domain.md)
 - [Machine-readable catalog](catalog.json)
+- [Local read-only MCP server](docs/mcp.md) — search, route, inspect references, and optionally read pinned public topic files from authorized clones.
 - [Provenance graph and review audit](docs/provenance.md) — trace claims, citations and simulations; identify cross-repository overlap candidates.
 - [Federated topic index and search](federated/README.md) — pinned topic records across the ten public knowledge repositories (initial snapshot: 1,161).
 

@@ -1,0 +1,5 @@
+# Optional local LSA retrieval (Python 3.12); no model/API dependencies.
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+threadpoolctl==3.6.0

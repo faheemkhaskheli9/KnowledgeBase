@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "description": "Author-curated cross-domain regression set; not independent, blind, exhaustive or representative. Minimum acceptable targets. Includes every indexed repository.",
+  "cases": [
+    {
+      "id": "cache",
+      "query": "How should a distributed cache be designed to handle hot keys?",
+      "expected": [
+        {
+          "repository": "Computer-Science-Knowledge-Base",
+          "path": "software-engineering/case-studies/design-distributed-cache.md"
+        }
+      ]
+    },
+    {
+      "id": "bayes",
+      "query": "How do prior and conditional probability update a belief after evidence?",
+      "expected": [
+        {
+          "repository": "Mathematics-Knowledge-Base",
+          "path": "probability/conditional-probability-and-bayes-rule.md"
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "query": "How do randomization and experimental design reduce confounding?",
+      "expected": [
+        {
+          "repository": "Scientific-Research-Knowledge-Base",
+          "path": "methods/experimental-design-and-randomization.md"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "query": "Why does inflation reduce purchasing power over several years?",
+      "expected": [
+        {
+          "repository": "Social-Sciences-Knowledge-Base",
+          "path": "economics/inflation-and-purchasing-power.md"
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "query": "Balance a virtual economy using currency sources and sinks",
+      "expected": [
+        {
+          "repository": "Game-Design-KnowledgeBase",
+          "path": "progression/game-economy-sources-and-sinks.md"
+        }
+      ]
+    },
+    {
+      "id": "enzyme",
+      "query": "Why does reaction velocity plateau at high substrate concentration?",
+      "expected": [
+        {
+          "repository": "Life-Sciences-Knowledge-Base",
+          "path": "cell-biology/topics/enzyme-kinetics.md"
+        }
+      ]
+    },
+    {
+      "id": "eigen",
+      "query": "How do eigenvectors keep their direction under a linear transformation?",
+      "expected": [
+        {
+          "repository": "Mathematics-Knowledge-Base",
+          "path": "linear-algebra/eigenvalues-and-eigenvectors.md"
+        }
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "query": "Quantify predictive uncertainty in Bayesian neural networks",
+      "expected": [
+        {
+          "repository": "AI-Knowledge-Base",
+          "path": "concepts/bayesian-deep-learning-and-uncertainty.md"
+        }
+      ]
+    },
+    {
+      "id": "insulin",
+      "query": "Compare insulin types by their pharmacological duration",
+      "expected": [
+        {
+          "repository": "Medical-Knowledge-Base",
+          "path": "docs/medicines/monographs/insulin.md"
+        }
+      ]
+    },
+    {
+      "id": "oscillation",
+      "query": "What changes the response of a mechanically damped oscillator?",
+      "expected": [
+        {
+          "repository": "Engineering-Knowledge-Base",
+          "path": "mechanical-engineering/topics/damped-oscillator.md"
+        }
+      ]
+    },
+    {
+      "id": "lattice",
+      "query": "Estimate equilibrium vacancy concentration in a crystal lattice",
+      "expected": [
+        {
+          "repository": "Physical-Sciences-Knowledge-Base",
+          "path": "materials-science/topics/vacancy-equilibrium.md"
+        }
+      ]
+    },
+    {
+      "id": "trace",
+      "query": "Trace measurement data provenance from collection to analysis",
+      "expected": [
+        {
+          "repository": "Scientific-Research-Knowledge-Base",
+          "path": "data/data-provenance-and-measurement-quality.md"
+        }
+      ]
+    },
+    {
+      "id": "flight",
+      "query": "Book a flight to Dubai tomorrow",
+      "expected": []
+    },
+    {
+      "id": "parcel",
+      "query": "Track my parcel delivery",
+      "expected": []
+    },
+    {
+      "id": "poem",
+      "query": "Write a birthday poem for my aunt",
+      "expected": []
+    },
+    {
+      "id": "gibberish",
+      "query": "xqzv blorf quuxx",
+      "expected": []
+    }
+  ]
+}

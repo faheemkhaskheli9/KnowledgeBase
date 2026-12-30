@@ -11,7 +11,8 @@
 - [x] Schedule deterministic snapshot refresh and validate generated artifacts before publication.
 - [x] Refresh expanded science/engineering indexes and discover newly documented domains.
 - [x] Add topic-path retrieval diagnostic and stale-label validation.
-- [ ] Improve retrieval with independently sampled queries and semantic matching
+- [x] Add optional offline latent-semantic hybrid reranking and cross-domain breadth diagnostic.
+- [ ] Evaluate independent queries and dense semantic matching before promoting hybrid retrieval.
 - [x] Build offline topic-level federated discovery with commit/index provenance.
 - [x] Build pinned topic/claim provenance graph, cross-repository overlap detection and structured assertion conflict pilot.
 - [ ] Expand claim and assertion coverage, independently review overlap findings, and evaluate numerical/semantic contradiction detection

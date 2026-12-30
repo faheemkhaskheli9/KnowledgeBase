@@ -6,7 +6,7 @@ import unittest
 
 from build_federated_index import MANIFEST, checked_manifest, build
 from federated_search import load_topics
-from refresh_federation import new_manifest, refresh, source_url
+from refresh_federation import index_paths, new_manifest, refresh, source_url
 
 
 def git(root,*args):
@@ -77,6 +77,17 @@ class RefreshTests(unittest.TestCase):
             refresh(self.workspace,self.manifest,self.output,apply=True)
         self.assertEqual(before,self.manifest.read_bytes())
         self.assertEqual(len(load_topics(self.output,self.manifest)),len(original))
+
+    def test_domain_discovery_is_scoped(self):
+        tree = {p: "a"*40 for p in ("physics/INDEX.md", "new-domain/INDEX.md",
+                "new-domain/README.md", "new-domain/AGENTS.md", "new-domain/SOURCES.md",
+                "incomplete/INDEX.md", "nested/sub/INDEX.md", ".hidden/INDEX.md")}
+        self.assertEqual(index_paths("Physical-Sciences-Knowledge-Base", ["physics/INDEX.md"], tree),
+                         ["new-domain/INDEX.md", "physics/INDEX.md"])
+        self.assertEqual(index_paths("AI-Knowledge-Base", ["physics/INDEX.md"], tree),
+                         ["physics/INDEX.md"])
+        with self.assertRaisesRegex(ValueError, "missing known index"):
+            index_paths("Physical-Sciences-Knowledge-Base", ["gone/INDEX.md"], tree)
 
     def test_wrong_origin_rejected(self):
         root=self.workspace/"Medical-Knowledge-Base"

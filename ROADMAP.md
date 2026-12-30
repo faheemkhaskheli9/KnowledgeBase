@@ -8,6 +8,8 @@
 - [x] Add development and diagnostic query corpora with cross-domain and out-of-scope cases; improve phrase-aware lexical routing.
 - [x] Add pinned public topic-index snapshots and lexical topic-enhanced diagnostic routing (1161 topics across ten repositories).
 - [x] Schedule deterministic snapshot refresh and validate generated artifacts before publication.
+- [x] Refresh expanded science/engineering indexes and discover newly documented domains.
+- [x] Add topic-path retrieval diagnostic and stale-label validation.
 - [ ] Improve retrieval with independently sampled queries and semantic matching
 - [x] Build offline topic-level federated discovery with commit/index provenance.
 - [x] Build pinned topic/claim provenance graph, cross-repository overlap detection and structured assertion conflict pilot.

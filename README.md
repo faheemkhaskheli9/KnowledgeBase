@@ -11,7 +11,7 @@ A public directory of source-oriented learning and reference repositories for st
 | [Mathematics](https://github.com/faheemkhaskheli9/Mathematics-Knowledge-Base) | Linear algebra, calculus, statistics, optimization, discrete mathematics | Draft reference resources |
 | [Physical Sciences](https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base) | Physics, chemistry, astronomy, earth science, materials science | Draft resources and simulations |
 | [Life Sciences](https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base) | Biology, genetics, molecular biology, cell biology, ecology | Draft resources and simulations |
-| [Engineering](https://github.com/faheemkhaskheli9/Engineering-Knowledge-Base) | Robotics, electrical, mechanical, civil, chemical engineering, energy systems | Draft resources and simulations; some domains planned |
+| [Engineering](https://github.com/faheemkhaskheli9/Engineering-Knowledge-Base) | Robotics, electrical, mechanical, civil, chemical engineering, energy systems | Draft resources and simulations |
 | [Medical and Healthcare AI](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base) | Medical conditions, medicines, pharmacology, clinical references | Populated; pending clinical review |
 | [Game Design and Development](https://github.com/faheemkhaskheli9/Game-Design-KnowledgeBase) | Gameplay, RPG progression, level design, game mechanics, procedural generation | Populated |
 | [Scientific Research](https://github.com/faheemkhaskheli9/Scientific-Research-Knowledge-Base) | Research methods, experimental design, reproducibility, literature review | Draft reference resources |
@@ -36,9 +36,9 @@ AI assistants can also use the [knowledge base routing guide](https://github.com
 - [Machine-readable catalog](catalog.json)
 - [Local read-only MCP server](docs/mcp.md) — search, route, inspect references, and optionally read pinned public topic files from authorized clones.
 - [Provenance graph and review audit](docs/provenance.md) — trace claims, citations and simulations; identify cross-repository overlap candidates.
-- [Federated topic index and search](federated/README.md) — pinned topic records across the ten public knowledge repositories (initial snapshot: 1,161).
+- [Federated topic index and search](federated/README.md) — pinned topic records across the ten public knowledge repositories (1,186 as of the 2026-12-30 partial refresh).
 
-Run `python federated_search.py search 'cache eviction'` for topic paths, or `python federated_search.py route 'membrane permeability'` to supplement catalog routing. Run tests: `python -m unittest -v`. Run `python knowledge_metadata.py` for the pilot evidence-metadata assessment. Validate catalog entries locally with `python check_catalog.py`, or check public GitHub entry paths with `python check_catalog.py --remote` (network required; unverified requests are reported separately from missing entries). Run `python evaluate_router.py --summary` for development routing metrics and `python evaluate_router.py --challenge` for diagnostic misses. See [routing evaluation](evals/README.md). This is lexical routing, not semantic retrieval, not an MCP server, and not automatic synchronization.
+Run `python federated_search.py search 'cache eviction'` for topic paths, or `python federated_search.py route 'membrane permeability'` to supplement catalog routing. Run tests: `python -m unittest -v`. Run `python knowledge_metadata.py` for the pilot evidence-metadata assessment. Validate catalog entries locally with `python check_catalog.py`, or check public GitHub entry paths with `python check_catalog.py --remote` (network required; unverified requests are reported separately from missing entries). Run `python evaluate_router.py --summary` for development routing metrics and `python evaluate_router.py --challenge` for diagnostic misses. See [routing evaluation](evals/README.md). Run `python evaluate_topics.py --summary` for topic-path diagnostics. The CLI uses lexical routing, not semantic retrieval or automatic synchronization; the separate read-only MCP server exposes these discovery tools.
 
 ## Local checkout compatibility pilot
 

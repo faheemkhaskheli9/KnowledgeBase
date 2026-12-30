@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "description": "Author-curated topic diagnostic; not independent or representative. Expected references are minimum acceptable target topics, not exhaustive relevance judgments.",
+  "cases": [
+    {
+      "id": "parallax",
+      "query": "How can apparent stellar wobble determine distance in parsecs?",
+      "expected": [
+        {
+          "repository": "Physical-Sciences-Knowledge-Base",
+          "path": "astronomy/topics/stellar-parallax.md"
+        }
+      ]
+    },
+    {
+      "id": "pair",
+      "query": "Why does an interacting pair have an energy minimum and a repulsive core?",
+      "expected": [
+        {
+          "repository": "Physical-Sciences-Knowledge-Base",
+          "path": "chemistry/computational/lennard-jones-potential.md"
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "query": "Keep molecular families in separate train and test partitions to prevent leakage",
+      "expected": [
+        {
+          "repository": "Physical-Sciences-Knowledge-Base",
+          "path": "chemistry/computational/grouped-benchmark-split.md"
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "query": "Temperature adjustment after a sudden radiative forcing step",
+      "expected": [
+        {
+          "repository": "Physical-Sciences-Knowledge-Base",
+          "path": "earth-science/topics/climate-transient-response.md"
+        }
+      ]
+    },
+    {
+      "id": "vacancy",
+      "query": "How do missing sites in a crystal depend on the Boltzmann factor?",
+      "expected": [
+        {
+          "repository": "Physical-Sciences-Knowledge-Base",
+          "path": "materials-science/topics/vacancy-equilibrium.md"
+        }
+      ]
+    },
+    {
+      "id": "truss",
+      "query": "Resolve axial forces in a triangular pin joint structure",
+      "expected": [
+        {
+          "repository": "Engineering-Knowledge-Base",
+          "path": "civil-engineering/topics/symmetric-truss-equilibrium.md"
+        }
+      ]
+    },
+    {
+      "id": "filter",
+      "query": "Attenuation and phase shift at the cutoff of a resistor capacitor filter",
+      "expected": [
+        {
+          "repository": "Engineering-Knowledge-Base",
+          "path": "electrical-engineering/topics/rc-low-pass-response.md"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "query": "Account for losses in an energy storage charge discharge cycle",
+      "expected": [
+        {
+          "repository": "Engineering-Knowledge-Base",
+          "path": "energy-systems/topics/storage-energy-accounting.md"
+        }
+      ]
+    },
+    {
+      "id": "aero",
+      "query": "How are aerodynamic lift and drag coefficients related to speed?",
+      "expected": [
+        {
+          "repository": "Engineering-Knowledge-Base",
+          "path": "aerospace-engineering/topics/aerodynamic-forces.md"
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "query": "Position regulation with a velocity cap and monotonic convergence",
+      "expected": [
+        {
+          "repository": "Engineering-Knowledge-Base",
+          "path": "robotics/topics/bounded-position-feedback.md"
+        }
+      ]
+    },
+    {
+      "id": "inheritance",
+      "query": "Why are three symbol pairs distributed one to two to one?",
+      "expected": [
+        {
+          "repository": "Life-Sciences-Knowledge-Base",
+          "path": "genetics/topics/mendelian-probability.md"
+        }
+      ]
+    },
+    {
+      "id": "homeostasis",
+      "query": "Negative feedback restoring an internal reference value",
+      "expected": [
+        {
+          "repository": "Life-Sciences-Knowledge-Base",
+          "path": "physiology/topics/homeostatic-feedback.md"
+        }
+      ]
+    },
+    {
+      "id": "doubling",
+      "query": "How does binary division illustrate abstract doubling across steps?",
+      "expected": [
+        {
+          "repository": "Life-Sciences-Knowledge-Base",
+          "path": "microbiology/topics/ideal-binary-fission.md"
+        }
+      ]
+    },
+    {
+      "id": "cross",
+      "query": "Compare a simple harmonic oscillator and mechanical damping",
+      "expected": [
+        {
+          "repository": "Physical-Sciences-Knowledge-Base",
+          "path": "physics/topics/harmonic-oscillator.md"
+        },
+        {
+          "repository": "Engineering-Knowledge-Base",
+          "path": "mechanical-engineering/topics/damped-oscillator.md"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "query": "Will it rain in Karachi tomorrow?",
+      "expected": []
+    },
+    {
+      "id": "reservation",
+      "query": "Reserve a hotel room for tonight",
+      "expected": []
+    },
+    {
+      "id": "translation",
+      "query": "Translate good morning into Japanese",
+      "expected": []
+    },
+    {
+      "id": "nonsense",
+      "query": "zzzznotaknowledgeterm",
+      "expected": []
+    }
+  ]
+}

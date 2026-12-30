@@ -18,6 +18,29 @@ def source_url(repo):
     return "https://github.com/faheemkhaskheli9/" + repo
 
 
+# Only consolidated domain-layout repositories may discover new index files.
+DOMAIN_LAYOUT = frozenset({"Physical-Sciences-Knowledge-Base",
+                           "Engineering-Knowledge-Base", "Life-Sciences-Knowledge-Base"})
+
+
+def index_paths(name, known, tree):
+    """Keep known indexes and discover documented top-level science domains."""
+    paths = set(known)
+    if name in DOMAIN_LAYOUT:
+        for path in tree:
+            if path.count("/") != 1 or not path.endswith("/INDEX.md"):
+                continue
+            domain = path.split("/")[0]
+            if domain.startswith("."):
+                continue
+            if all(f"{domain}/{file}" in tree for file in ("README.md", "AGENTS.md", "SOURCES.md")):
+                paths.add(path)
+    for path in paths:
+        if path not in tree:
+            raise ValueError(f"missing known index: {name}/{path}")
+    return sorted(paths)
+
+
 def new_manifest(workspace, current):
     """Read origin/main, not worktree/HEAD. Fail closed on any missing index."""
     records = []
@@ -40,10 +63,7 @@ def new_manifest(workspace, current):
                 if mode in ("100644", "100755") and kind == "blob":
                     tree[path.decode("utf-8")] = sha
         indexes = []
-        for i in old["indexes"]:
-            path = i["path"]
-            if path not in tree:
-                raise ValueError(f"missing known index: {name}/{path}")
+        for path in index_paths(name, (i["path"] for i in old["indexes"]), tree):
             indexes.append({"path":path,"blob_sha":tree[path]})
         records.append({"repository":name,"revision":revision,"indexes":indexes})
     return {"schema_version":1,"repositories":records}

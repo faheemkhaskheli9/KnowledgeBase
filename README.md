@@ -1,0 +1,26 @@
+# Knowledge Base — Education, Science, Engineering and AI
+
+A public directory of source-oriented learning and reference repositories for students, software developers, researchers, engineers and AI agents. Browse by discipline to find educational Markdown notes, topic indexes, practical code examples, and standalone computational simulations where available.
+
+## Public knowledge base directory
+
+| Knowledge base | Topics | Status |
+|---|---|---|
+| [Artificial Intelligence and Machine Learning](https://github.com/faheemkhaskheli9/AI-Knowledge-Base) | AI, deep learning, LLMs, RAG, AI agents, computer vision, reinforcement learning, MLOps | Populated |
+| [Computer Science](https://github.com/faheemkhaskheli9/Computer-Science-Knowledge-Base) | Software engineering, system design, distributed systems, databases, cybersecurity | Populated; other domains planned |
+| [Mathematics](https://github.com/faheemkhaskheli9/Mathematics-Knowledge-Base) | Linear algebra, calculus, statistics, optimization, discrete mathematics | Planned |
+| [Physical Sciences](https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base) | Physics, chemistry, astronomy, earth science, materials science | Draft resources and simulations |
+| [Life Sciences](https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base) | Biology, genetics, molecular biology, cell biology, ecology | Draft resources and simulations |
+| [Engineering](https://github.com/faheemkhaskheli9/Engineering-Knowledge-Base) | Robotics, electrical, mechanical, civil, chemical engineering, energy systems | Draft resources and simulations; some domains planned |
+| [Medical and Healthcare AI](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base) | Medical conditions, medicines, pharmacology, clinical references | Populated; pending clinical review |
+| [Game Design and Development](https://github.com/faheemkhaskheli9/Game-Design-KnowledgeBase) | Gameplay, RPG progression, level design, game mechanics, procedural generation | Populated |
+| [Scientific Research](https://github.com/faheemkhaskheli9/Scientific-Research-Knowledge-Base) | Research methods, experimental design, reproducibility, literature review | Planned |
+| [Social Sciences](https://github.com/faheemkhaskheli9/Social-Sciences-Knowledge-Base) | Sociology, economics, politics, psychology, demography | Planned |
+
+## How to use this collection
+
+Choose a discipline above and start with that repository's README, topic index and agent instructions. Drafts and planned areas are not verified reference material. Check cited primary sources and current guidance before relying on technical or clinical claims.
+
+Software engineering and cybersecurity have been consolidated into Computer Science; chemistry has been consolidated into Physical Sciences. This directory points to active destinations rather than duplicate historical repositories.
+
+AI assistants can also use the [knowledge base routing guide](https://github.com/faheemkhaskheli9/AI-Knowledge-Base/blob/main/CHATGPT-KB-ROUTER.md) to select relevant references. This does not automatically grant repository access or synchronize content.

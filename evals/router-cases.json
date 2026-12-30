@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "purpose": "Development regression corpus, tuned against these cases; not independent ground truth.",
+  "cases": [
+    {
+      "id": "route-01",
+      "query": "How does a transformer attention head work?",
+      "acceptable_top1": [
+        "AI-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "AI-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-02",
+      "query": "Compare RAG and fine-tuning for an enterprise assistant",
+      "acceptable_top1": [
+        "AI-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "AI-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-03",
+      "query": "Design a resilient distributed database with message queues",
+      "acceptable_top1": [
+        "Computer-Science-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Computer-Science-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-04",
+      "query": "What is OWASP threat modeling?",
+      "acceptable_top1": [
+        "Computer-Science-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Computer-Science-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-05",
+      "query": "Explain drug interactions and pharmacology",
+      "acceptable_top1": [
+        "Medical-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Medical-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-06",
+      "query": "What are clinical guidelines for medication safety?",
+      "acceptable_top1": [
+        "Medical-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Medical-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-07",
+      "query": "Calculate an ideal gas pressure in chemistry",
+      "acceptable_top1": [
+        "Physical-Sciences-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Physical-Sciences-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-08",
+      "query": "Explain planetary orbital mechanics",
+      "acceptable_top1": [
+        "Physical-Sciences-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Physical-Sciences-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-09",
+      "query": "How does genetic drift affect allele frequency?",
+      "acceptable_top1": [
+        "Life-Sciences-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Life-Sciences-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-10",
+      "query": "Model predator prey population dynamics in ecology",
+      "acceptable_top1": [
+        "Life-Sciences-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Life-Sciences-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-11",
+      "query": "Explain PID control for a robotic arm",
+      "acceptable_top1": [
+        "Engineering-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Engineering-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-12",
+      "query": "How to model an RC circuit transient?",
+      "acceptable_top1": [
+        "Engineering-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Engineering-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-13",
+      "query": "Explain eigenvalues and eigenvectors",
+      "acceptable_top1": [
+        "Mathematics-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-14",
+      "query": "Compare Bayesian inference and frequentist statistics",
+      "acceptable_top1": [
+        "Mathematics-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-15",
+      "query": "Plan a systematic review with reproducible experiments",
+      "acceptable_top1": [
+        "Scientific-Research-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Scientific-Research-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-16",
+      "query": "How to evaluate hypothesis testing and bias in research?",
+      "acceptable_top1": [
+        "Scientific-Research-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Scientific-Research-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-17",
+      "query": "Explain economic inequality and public policy",
+      "acceptable_top1": [
+        "Social-Sciences-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Social-Sciences-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-18",
+      "query": "Compare social institutions and demographic change",
+      "acceptable_top1": [
+        "Social-Sciences-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Social-Sciences-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-19",
+      "query": "Balance an RPG loot economy and combat progression",
+      "acceptable_top1": [
+        "Game-Design-KnowledgeBase"
+      ],
+      "expected_top3": [
+        "Game-Design-KnowledgeBase"
+      ]
+    },
+    {
+      "id": "route-20",
+      "query": "Design level difficulty and player onboarding",
+      "acceptable_top1": [
+        "Game-Design-KnowledgeBase"
+      ],
+      "expected_top3": [
+        "Game-Design-KnowledgeBase"
+      ]
+    },
+    {
+      "id": "route-21",
+      "query": "Build a secure RAG agent with authentication",
+      "acceptable_top1": [
+        "AI-Knowledge-Base",
+        "Computer-Science-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "AI-Knowledge-Base",
+        "Computer-Science-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-22",
+      "query": "Evaluate clinical AI hallucinations and medication safety",
+      "acceptable_top1": [
+        "AI-Knowledge-Base",
+        "Medical-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "AI-Knowledge-Base",
+        "Medical-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-23",
+      "query": "Model a robot arm using linear algebra and kinematics",
+      "acceptable_top1": [
+        "Engineering-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Engineering-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-24",
+      "query": "Design a reproducible genetics experiment with statistical inference",
+      "acceptable_top1": [
+        "Life-Sciences-Knowledge-Base",
+        "Scientific-Research-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Life-Sciences-Knowledge-Base",
+        "Scientific-Research-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-25",
+      "query": "Study thermodynamics and energy engineering",
+      "acceptable_top1": [
+        "Physical-Sciences-Knowledge-Base",
+        "Engineering-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Physical-Sciences-Knowledge-Base",
+        "Engineering-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-26",
+      "query": "Use probability to simulate RPG loot drops",
+      "acceptable_top1": [
+        "Game-Design-KnowledgeBase",
+        "Mathematics-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Game-Design-KnowledgeBase",
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-27",
+      "query": "Evaluate causal inference in economic policy research",
+      "acceptable_top1": [
+        "Social-Sciences-Knowledge-Base",
+        "Scientific-Research-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Social-Sciences-Knowledge-Base",
+        "Scientific-Research-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-28",
+      "query": "Analyze chemistry measurement uncertainty and reproducibility",
+      "acceptable_top1": [
+        "Physical-Sciences-Knowledge-Base",
+        "Scientific-Research-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Physical-Sciences-Knowledge-Base",
+        "Scientific-Research-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-29",
+      "query": "How can neural networks learn from brain research?",
+      "acceptable_top1": [
+        "AI-Knowledge-Base",
+        "Brain"
+      ],
+      "expected_top3": [
+        "AI-Knowledge-Base",
+        "Brain",
+        "Scientific-Research-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "route-30",
+      "query": "Find a good hotel near the beach",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "route-31",
+      "query": "Write a birthday greeting for my sister",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "route-32",
+      "query": "What is today's weather forecast in Karachi?",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "route-33",
+      "query": "Translate good morning into Urdu",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "route-34",
+      "query": "Suggest a dinner recipe",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "route-35",
+      "query": "Find flights for my family holiday",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "route-36",
+      "query": "What should I wear to a wedding?",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "route-37",
+      "query": "Write a business email to request documents",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "route-38",
+      "query": "development design systems",
+      "acceptable_top1": [],
+      "expected_top3": []
+    }
+  ]
+}

@@ -13,3 +13,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m unittest -v
+      - run: python evaluate_router.py --summary
+      - run: python evaluate_router.py --challenge --summary

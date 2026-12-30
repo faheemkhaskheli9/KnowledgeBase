@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "purpose": "Post-tuning diagnostic cases authored in the same session; excluded from keyword tuning. Not an independently sampled held-out benchmark.",
+  "cases": [
+    {
+      "id": "challenge-01",
+      "query": "Why does a language model confabulate answers?",
+      "acceptable_top1": [
+        "AI-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "AI-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-02",
+      "query": "Cache eviction strategies for a scalable backend",
+      "acceptable_top1": [
+        "Computer-Science-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Computer-Science-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-03",
+      "query": "How do nonideal solutions deviate from Raoult's law?",
+      "acceptable_top1": [
+        "Physical-Sciences-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Physical-Sciences-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-04",
+      "query": "What causes membrane permeability to change?",
+      "acceptable_top1": [
+        "Life-Sciences-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Life-Sciences-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-05",
+      "query": "Calculate beam deflection under a uniform load",
+      "acceptable_top1": [
+        "Engineering-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Engineering-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-06",
+      "query": "Explain the Jacobian and constrained optimization",
+      "acceptable_top1": [
+        "Mathematics-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-07",
+      "query": "How should I preregister an empirical study?",
+      "acceptable_top1": [
+        "Scientific-Research-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Scientific-Research-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-08",
+      "query": "Explain social mobility and labor market segmentation",
+      "acceptable_top1": [
+        "Social-Sciences-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Social-Sciences-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-09",
+      "query": "Design a crafting inventory without runaway inflation",
+      "acceptable_top1": [
+        "Game-Design-KnowledgeBase"
+      ],
+      "expected_top3": [
+        "Game-Design-KnowledgeBase"
+      ]
+    },
+    {
+      "id": "challenge-10",
+      "query": "How can a medication reconciliation assistant cite evidence?",
+      "acceptable_top1": [
+        "Medical-Knowledge-Base",
+        "AI-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Medical-Knowledge-Base",
+        "AI-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-11",
+      "query": "Compare error bars in chemistry and Bayesian statistical models",
+      "acceptable_top1": [
+        "Physical-Sciences-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Physical-Sciences-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-12",
+      "query": "Model predator prey interactions using differential equations",
+      "acceptable_top1": [
+        "Life-Sciences-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ],
+      "expected_top3": [
+        "Life-Sciences-Knowledge-Base",
+        "Mathematics-Knowledge-Base"
+      ]
+    },
+    {
+      "id": "challenge-13",
+      "query": "Plan a holiday itinerary for Osaka",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "challenge-14",
+      "query": "Write a thank-you message to a teacher",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "challenge-15",
+      "query": "Find current stock prices",
+      "acceptable_top1": [],
+      "expected_top3": []
+    },
+    {
+      "id": "challenge-16",
+      "query": "Tell me the latest cricket match results",
+      "acceptable_top1": [],
+      "expected_top3": []
+    }
+  ]
+}

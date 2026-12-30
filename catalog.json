@@ -13,13 +13,25 @@
         "machine",
         "learning",
         "deep",
-        "learning",
         "llm",
         "rag",
         "agents",
         "agi",
         "vision",
-        "speech"
+        "speech",
+        "transformer",
+        "attention",
+        "neural networks",
+        "deep learning",
+        "machine learning",
+        "artificial intelligence",
+        "fine tuning",
+        "finetuning",
+        "llms",
+        "agent",
+        "computer vision",
+        "reinforcement learning",
+        "embeddings"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -43,7 +55,21 @@
         "networks",
         "databases",
         "operating",
-        "systems"
+        "systems",
+        "computer science",
+        "software engineering",
+        "system design",
+        "distributed systems",
+        "distributed database",
+        "message queues",
+        "operating systems",
+        "owasp",
+        "threat modeling",
+        "authentication",
+        "authorization",
+        "secure coding",
+        "network security",
+        "data structures"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -61,7 +87,16 @@
         "pharmacology",
         "diagnosis",
         "diseases",
-        "treatment"
+        "treatment",
+        "drug interactions",
+        "clinical guidelines",
+        "medication safety",
+        "medications",
+        "medication",
+        "clinical ai",
+        "health",
+        "drug",
+        "clinical evidence"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -80,7 +115,17 @@
         "materials",
         "thermodynamics",
         "quantum",
-        "mechanics"
+        "mechanics",
+        "physical sciences",
+        "ideal gas",
+        "orbital mechanics",
+        "planetary",
+        "chemical experiment",
+        "chemical kinetics",
+        "electromagnetism",
+        "heat transfer",
+        "materials science",
+        "measurement uncertainty"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -96,10 +141,18 @@
         "ecology",
         "neuroscience",
         "cell",
-        "biology",
         "evolution",
         "molecular",
-        "biology"
+        "life sciences",
+        "genetic drift",
+        "allele frequency",
+        "population genetics",
+        "predator prey",
+        "cell biology",
+        "molecular biology",
+        "genetic",
+        "inheritance",
+        "genomics"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -119,7 +172,20 @@
         "chemical",
         "energy",
         "control",
-        "systems"
+        "systems",
+        "robot arm",
+        "robotic arm",
+        "kinematics",
+        "pid",
+        "control systems",
+        "feedback control",
+        "rc circuit",
+        "circuit",
+        "electrical engineering",
+        "mechanical engineering",
+        "civil engineering",
+        "chemical engineering",
+        "energy engineering"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -138,7 +204,18 @@
         "optimization",
         "logic",
         "graphs",
-        "numerical"
+        "numerical",
+        "linear algebra",
+        "eigenvalues",
+        "eigenvectors",
+        "eigenvalue",
+        "eigenvector",
+        "bayesian inference",
+        "statistical inference",
+        "hypothesis testing",
+        "causal inference",
+        "differential equations",
+        "numerical methods"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -158,7 +235,17 @@
         "literature",
         "reproducibility",
         "data",
-        "provenance"
+        "provenance",
+        "scientific research",
+        "systematic review",
+        "reproducible",
+        "experiment",
+        "hypothesis testing",
+        "experimental design",
+        "evidence synthesis",
+        "literature review",
+        "causal inference",
+        "research ethics"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -173,12 +260,22 @@
         "governance",
         "psychology",
         "sociology",
-        "business",
         "development",
         "social",
         "science",
         "policy",
-        "inequality"
+        "inequality",
+        "social sciences",
+        "economic inequality",
+        "economic policy",
+        "public policy",
+        "social institutions",
+        "demographic",
+        "demography",
+        "economic",
+        "behavioral economics",
+        "social psychology",
+        "business economics"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -196,8 +293,18 @@
         "progression",
         "balance",
         "storytelling",
-        "game",
-        "development"
+        "development",
+        "game design",
+        "game development",
+        "rpg",
+        "loot",
+        "combat",
+        "player onboarding",
+        "level difficulty",
+        "game balance",
+        "player progression",
+        "game economy",
+        "game mechanics"
       ],
       "visibility": "public",
       "kind": "knowledge"
@@ -211,8 +318,12 @@
         "simulation",
         "physics",
         "dynamics",
-        "weather",
-        "astronomy"
+        "astronomy",
+        "scientific simulation",
+        "physics simulation",
+        "weather simulation",
+        "computational simulation",
+        "interactive simulation"
       ],
       "visibility": "public",
       "kind": "implementation"
@@ -226,7 +337,10 @@
         "evolution",
         "genetics",
         "simulation",
-        "biology"
+        "biology",
+        "evolution simulation",
+        "genetic simulation",
+        "population evolution"
       ],
       "visibility": "public",
       "kind": "implementation"
@@ -240,8 +354,10 @@
         "brain",
         "cognition",
         "agi",
-        "research",
-        "architecture"
+        "architecture",
+        "brain research",
+        "cognitive architecture",
+        "brain inspired"
       ],
       "visibility": "public",
       "kind": "implementation"

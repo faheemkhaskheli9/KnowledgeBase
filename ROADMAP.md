@@ -5,7 +5,8 @@
 - [x] Establish versioned topic, claim, citation and simulation metadata; validate three real draft pilot records in CI.
 - [ ] Expand metadata manifests across domains and independently review claims.
 - [ ] Verify topic-level cross-domain links and source freshness in CI
-- [ ] Add query evaluation corpus with cross-domain and out-of-scope cases
+- [x] Add development and diagnostic query corpora with cross-domain and out-of-scope cases; improve phrase-aware lexical routing.
+- [ ] Improve diagnostic routing via current topic indexes, independently sampled queries, and semantic retrieval
 - [ ] Build topic-level federated retrieval and provenance graph
 - [ ] Add read-only MCP service with explicit tool permissions and private-data exclusion
 - [ ] Integrate external simulation metadata and reproducibility checks

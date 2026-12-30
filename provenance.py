@@ -128,7 +128,7 @@ def graph(indexed, records, indexes, assertions=()):
         edge(claim, "has-assertion", observation)
         edge(observation, "about-proposition", proposition)
     return {"schema_version": 1, "coverage": {"indexed_topics": len(indexed_keys),
-            "metadata_topics_attached": attached, "metadata_topics_unmatched": unmatched},
+            "metadata_topics_attached": attached, "metadata_topics_unmatched": sorted(unmatched, key=lambda t: (t["repository"], t["revision"], t["path"]))},
             "nodes": [nodes[k] for k in sorted(nodes)],
             "edges": [{"from": a, "relation": rel, "to": b} for a, rel, b in sorted(edges)],
             "notice": "Index and metadata provenance only; no external source, claim, or simulation correctness independently established."}

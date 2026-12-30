@@ -18,7 +18,8 @@
 - [ ] Expand claim and assertion coverage, independently review overlap findings, and evaluate numerical/semantic contradiction detection
 - [x] Add local read-only MCP service with bounded tools, public-only access and opt-in pinned Git topic reads.
 - [ ] Evaluate compatibility with additional MCP clients and deployments; no public unauthenticated endpoint
-- [ ] Integrate external simulation metadata and reproducibility checks
+- [x] Inventory and reproduce 66 standalone science/engineering models at pinned revisions.
+- [ ] Extend simulation metadata to other repositories and independent execution environments.
 
 - [x] Preserve the three-repository local checkout retrieval pilot and extend full index-format coverage through the federated snapshot.
 - [ ] Consolidate the local checkout and snapshot interfaces without losing pilot compatibility.

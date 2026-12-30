@@ -36,6 +36,7 @@ AI assistants can also use the [knowledge base routing guide](https://github.com
 - [Machine-readable catalog](catalog.json)
 - [Local read-only MCP server](docs/mcp.md) — search, route, inspect references, and optionally read pinned public topic files from authorized clones.
 - [Pilot citation freshness monitoring](docs/provenance.md#citation-freshness-monitoring) — recorded dates and scheduled reachability checks.
+- [Simulation reproducibility inventory](docs/simulation-reproducibility.md) — 66 revision-pinned model/test pairs and recorded repeat-run CSV hashes.
 - [Provenance graph and review audit](docs/provenance.md) — trace claims, citations and simulations; identify cross-repository overlap candidates.
 - [Federated topic index and search](federated/README.md) — pinned topic records across the ten public knowledge repositories (1,186 as of the 2026-12-30 partial refresh).
 

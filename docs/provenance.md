@@ -41,3 +41,7 @@ The tool does not fetch links, execute simulations, use an LLM or require a paid
 ## Citation freshness monitoring
 
 Run `python check_sources.py` for the recorded date/expiry report. The optional `--remote` mode checks link reachability using an HTTPS host allowlist ([policy](../metadata/citation-hosts.json)), bounded redirects and request timeouts. It checks HEAD first, falling back to a range GET only when HEAD is unsupported; it never reads response bodies. The weekly read-only workflow reports missing, blocked, unavailable and reachable links without editing metadata or promoting claims. A successful probe establishes neither a source's scientific currency nor claim support. The initial coverage is only three cited pilot sources; expanded manifests and explicit review remain required.
+
+## Simulation reproducibility
+
+The separate [reproducibility inventory and report](simulation-reproducibility.md) records exact model/test blobs and local repeat-run results. This does not attach historical claims to newer topic revisions or establish scientific validity.

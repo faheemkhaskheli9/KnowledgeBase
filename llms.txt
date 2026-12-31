@@ -7,6 +7,7 @@
 - [Medical sciences](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base/blob/HEAD/KB-INDEX.md)
 - [Physical sciences](https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base/blob/HEAD/README.md)
 - [Life sciences](https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base/blob/HEAD/README.md)
+- [Agricultural science and vertical farming](https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base/blob/main/agricultural-science/README.md)
 - [Engineering](https://github.com/faheemkhaskheli9/Engineering-Knowledge-Base/blob/HEAD/README.md)
 - [Mathematics](https://github.com/faheemkhaskheli9/Mathematics-Knowledge-Base/blob/HEAD/INDEX.md)
 - [Scientific research](https://github.com/faheemkhaskheli9/Scientific-Research-Knowledge-Base/blob/HEAD/INDEX.md)

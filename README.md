@@ -10,7 +10,7 @@ A public directory of source-oriented learning and reference repositories for st
 | [Computer Science](https://github.com/faheemkhaskheli9/Computer-Science-Knowledge-Base) | Software engineering, system design, distributed systems, databases, cybersecurity | Populated; other domains planned |
 | [Mathematics](https://github.com/faheemkhaskheli9/Mathematics-Knowledge-Base) | Linear algebra, calculus, statistics, optimization, discrete mathematics | Draft reference resources |
 | [Physical Sciences](https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base) | Physics, chemistry, astronomy, earth science, materials science | Draft resources and simulations |
-| [Life Sciences](https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base) | Biology, genetics, molecular biology, cell biology, ecology | Draft resources and simulations |
+| [Life Sciences](https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base) | Biology, genetics, molecular biology, cell biology, ecology, [agricultural science and vertical farming](https://github.com/faheemkhaskheli9/Life-Sciences-Knowledge-Base/tree/main/agricultural-science) | Draft resources and simulations |
 | [Engineering](https://github.com/faheemkhaskheli9/Engineering-Knowledge-Base) | Robotics, electrical, mechanical, civil, chemical engineering, energy systems | Draft resources and simulations |
 | [Medical and Healthcare AI](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base) | Medical conditions, medicines, pharmacology, clinical references | Populated; pending clinical review |
 | [Game Design and Development](https://github.com/faheemkhaskheli9/Game-Design-KnowledgeBase) | Gameplay, RPG progression, level design, game mechanics, procedural generation | Populated |

@@ -18,8 +18,8 @@
       "sha256": "6c47f19e36f1f807468aa9a31bef2aa7e83ca6f8630e593b1c45277b434745df"
     },
     "Life-Sciences-Knowledge-Base": {
-      "count": 12,
-      "sha256": "cbe272fbd399da141226d44541c1fa25928d44c9c23720b40cc7840edef7d948"
+      "count": 19,
+      "sha256": "62bc01b45121a2270c46948305f797102e716bd130e002002241fda52b07cd73"
     },
     "Mathematics-Knowledge-Base": {
       "count": 9,
@@ -42,5 +42,5 @@
       "sha256": "e7a36c3c1ed1236ca0f4290b9432fde24ca0d7f18863f46f2c29590ab2950836"
     }
   },
-  "source_manifest_sha256": "45fdca3ca2a6dce4cbd0feeae3247ae4fe9eb00b0863c721ca65f660cfaa5862"
+  "source_manifest_sha256": "3293e30001aa66b5fad0dba1ab1ee2c6f0fa93e74e6951df9a0214bd93460492"
 }

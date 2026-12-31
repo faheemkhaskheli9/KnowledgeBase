@@ -63,8 +63,12 @@
     },
     {
       "repository": "Life-Sciences-Knowledge-Base",
-      "revision": "4446fc5f358f199631f830dbfa44ff3c0c4e7cb2",
+      "revision": "35405f72eb524ea71a312ddae5ead50b62bd7df1",
       "indexes": [
+        {
+          "path": "agricultural-science/INDEX.md",
+          "blob_sha": "a9e381ba49a8fa4797cd5540f9849f0dd68b7408"
+        },
         {
           "path": "biochemistry/INDEX.md",
           "blob_sha": "e3b9e28f803a14a8ac4a05199f22287cc28e2938"

@@ -30,6 +30,14 @@ class FederatedTests(unittest.TestCase):
             self.assertIn("discovery-only", h["trust"])
             self.assertTrue(h["matched_terms"])
 
+    def test_agricultural_topics_discoverable(self):
+        for query, suffix in (("vertical farming", "/vertical-farming.md"),
+                              ("aeroponics nutrient film hydroponics", "/growing-systems-and-water.md"),
+                              ("LED lighting HVAC climate control", "/facility-engineering-and-automation.md")):
+            with self.subTest(query=query):
+                hits = self.engine.search(query, 5, "Life-Sciences-Knowledge-Base")
+                self.assertTrue(any(h["path"].endswith(suffix) for h in hits))
+                self.assertTrue(all(h["status_reported"] == "draft" for h in hits))
     def test_empty_and_freshness_abstention(self):
         self.assertEqual(self.engine.search("zzzzunmatched"), [])
         self.assertEqual(self.engine.repositories("What is today's weather forecast in Karachi?"), [])

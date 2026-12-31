@@ -11,6 +11,8 @@ python evaluate_router.py --federated --challenge --summary
 
 Each topic hit links to the exact commit and corresponding index. Read the full applicable topic and primary sources before using its content. A relevance score is not a confidence or evidence score. Status/date are index-provided metadata, not validated review or freshness. The existing `router.py` behavior is intentionally preserved; federated routing is an opt-in discovery enhancement.
 
+The 2026-12-31 partial refresh verified all nine Life Sciences index blob hashes and the pinned paths; the Life Sciences shard now contains 19 topics (seven new agricultural science topics), bringing total records to 1,193. All other shards retain their existing pins and checksums. Prior evaluation figures below are historical; the federation regression suite passed on this refresh.
+
 ## Snapshot reproducibility
 
 [source-manifest.json](source-manifest.json) lists each repository's pinned Git commit and source index blob hashes. [topics/snapshot.json](topics/snapshot.json) records the manifest hash and generated shard checksums/counts. Loading fails on inconsistent or missing shards.

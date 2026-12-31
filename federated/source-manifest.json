@@ -3,11 +3,11 @@
   "repositories": [
     {
       "repository": "AI-Knowledge-Base",
-      "revision": "52f2da219e21c6e41ba9d0a1f05c2193c57489b1",
+      "revision": "f7c6c04836155b8d303b4ff9b9ab1eee8e08972c",
       "indexes": [
         {
           "path": "INDEX.md",
-          "blob_sha": "32923aa4a4a1c5b3aecd9f020d495409faab1e16"
+          "blob_sha": "d5d3cd94ccd91361afcf3ab364cb8e9464023814"
         }
       ]
     },
@@ -63,11 +63,11 @@
     },
     {
       "repository": "Life-Sciences-Knowledge-Base",
-      "revision": "35405f72eb524ea71a312ddae5ead50b62bd7df1",
+      "revision": "59702512abf6f5225bb0e5458139bf79673f7c7d",
       "indexes": [
         {
           "path": "agricultural-science/INDEX.md",
-          "blob_sha": "a9e381ba49a8fa4797cd5540f9849f0dd68b7408"
+          "blob_sha": "ea9764a0d91ab0956e0679cc54c394212c23b0d4"
         },
         {
           "path": "biochemistry/INDEX.md",
@@ -139,37 +139,37 @@
     },
     {
       "repository": "Mathematics-Knowledge-Base",
-      "revision": "3996308b7a1f97bc0a88387b2301543e79ff57d4",
+      "revision": "bcaaa443fed0291e2582459b079f575b94916ce5",
       "indexes": [
         {
           "path": "index.json",
-          "blob_sha": "912b50e8647f666d5087bad5061f57eebba822a4"
+          "blob_sha": "fc4dc1133369af839b2445e867d8a56dff6de9ae"
         }
       ]
     },
     {
       "repository": "Scientific-Research-Knowledge-Base",
-      "revision": "0fbe15916ea697240bc290ed030299d9a84a09dd",
+      "revision": "542d2ac00c86ef1b2dbc7f97d8f7eaa86fa3278d",
       "indexes": [
         {
           "path": "index.json",
-          "blob_sha": "2fd28670a7c07381a1f69852a28e6915c6f0e00e"
+          "blob_sha": "ba655c7945fe73d754bfbc130613df3d9d6bc3d4"
         }
       ]
     },
     {
       "repository": "Social-Sciences-Knowledge-Base",
-      "revision": "a7f906e756a825fa7ec4ac1018e108aca2a7a2d4",
+      "revision": "e3de36c88ded98b3687851320163e503d34df62e",
       "indexes": [
         {
           "path": "index.json",
-          "blob_sha": "a0713d8d26d17a12e4042f27109124275bb8521d"
+          "blob_sha": "1f7199f164819808562058fd320bebce63173273"
         }
       ]
     },
     {
       "repository": "Game-Design-KnowledgeBase",
-      "revision": "3396b85d78fb6a0fe6c078881eae1bb966c175bd",
+      "revision": "339b8b5b9921c9a50950257aaedcfdf40ac7a6d6",
       "indexes": [
         {
           "path": "index.json",

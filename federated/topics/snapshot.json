@@ -2,8 +2,8 @@
   "schema_version": 1,
   "shards": {
     "AI-Knowledge-Base": {
-      "count": 461,
-      "sha256": "3efa88f6486a0eb6a6ea9c91de0e825d672871da61d93a5f8bbddde2d3ca26d5"
+      "count": 464,
+      "sha256": "41fcee095318b87b197ba497d8a6a6ae37d3c6a00b20543dce91175fac3a096b"
     },
     "Computer-Science-Knowledge-Base": {
       "count": 300,
@@ -18,12 +18,12 @@
       "sha256": "6c47f19e36f1f807468aa9a31bef2aa7e83ca6f8630e593b1c45277b434745df"
     },
     "Life-Sciences-Knowledge-Base": {
-      "count": 19,
-      "sha256": "62bc01b45121a2270c46948305f797102e716bd130e002002241fda52b07cd73"
+      "count": 26,
+      "sha256": "1b2174c6e81ff4cd44871efd15bb38ad8f06d00c04c57c9fdd35589698369f26"
     },
     "Mathematics-Knowledge-Base": {
-      "count": 9,
-      "sha256": "341300ea5984e8aaff0c153204b1ea04d49d9ca6b451f63a7fc4b4c29b28dd27"
+      "count": 12,
+      "sha256": "2ed44b08b3102bafb029adb29c3c18a1a80a82f54a26d4176b55aaa695c1648e"
     },
     "Medical-Knowledge-Base": {
       "count": 224,
@@ -34,13 +34,13 @@
       "sha256": "e3dd4fa467bc5d6b08f2bb6ee2bb25111e2a1bc609d665e5ea26517340479bce"
     },
     "Scientific-Research-Knowledge-Base": {
-      "count": 8,
-      "sha256": "04b67d99daa52c3904b1ce6524b5309f4a40106ca97fdbe358a17c3b77807c78"
+      "count": 11,
+      "sha256": "262fd741a9ac02cab5727c1f9adae7a3de5226e49a0c25a34aad8bc84f56353b"
     },
     "Social-Sciences-Knowledge-Base": {
-      "count": 9,
-      "sha256": "e7a36c3c1ed1236ca0f4290b9432fde24ca0d7f18863f46f2c29590ab2950836"
+      "count": 12,
+      "sha256": "9faaad36f8794611f5ec1de5dafc7d9b9d557e1bae566c019170a618940dfff3"
     }
   },
-  "source_manifest_sha256": "3293e30001aa66b5fad0dba1ab1ee2c6f0fa93e74e6951df9a0214bd93460492"
+  "source_manifest_sha256": "019ac98ef48e84e9f8d39df1a14c929a99a2baa336d9b92af672b2545947ffbf"
 }

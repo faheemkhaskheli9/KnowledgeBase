@@ -18,3 +18,5 @@ All open legacy issues were already migrated:
 No open legacy pull requests were returned. Original branches, issue discussion and Git history stay in the legacy repositories. New contributions should target the canonical destinations. Archive only after the owner reviews migration readiness; do not delete the sources. Confirm no new source changes or unmerged branches before archiving.
 
 License status: do not treat public visibility as a grant of reuse rights. The imported software-engineering license remains domain-specific. Other content/code licenses require an explicit owner decision and third-party attribution review.
+
+Update 2027-01-02: this directory repository is now MIT licensed by owner decision, after a review found no third-party content in it. The statement above still applies to the linked knowledge bases.

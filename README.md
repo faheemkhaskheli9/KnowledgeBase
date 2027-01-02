@@ -45,3 +45,7 @@ Run `python federated_search.py search 'cache eviction'` for topic paths, or `py
 ## Local checkout compatibility pilot
 
 Clone the Mathematics, Scientific Research and Social Sciences repositories as sibling directories; then run `python topics.py build /path/to/checkouts --snapshot topic-snapshot.json` and `python topics.py search "statistical power" --snapshot topic-snapshot.json`. The pilot requires HEAD to match cached origin/main and the catalog URL; run git fetch explicitly to refresh. It does not prove the cached revision is current or reachable remotely. The pilot uses committed indexes only and returns revision-pinned Markdown URLs, draft status, source URLs and matched terms. Missing or invalid checkouts are reported; a partial snapshot is not complete ecosystem coverage. No source files are executed. Scores are lexical, not evidence confidence.
+
+## License
+
+[MIT](LICENSE). This covers this repository only. Each linked knowledge base has its own terms.
